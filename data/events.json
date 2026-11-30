@@ -43,11 +43,11 @@
   },
   "https://afrotech.com/black-ai-conferences-2026": {
     "_tier": "web",
-    "appearances": 15,
+    "appearances": 16,
     "community": "Black Tech",
     "date": "April 27",
     "first_seen": "2026-08-17",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://afrotech.com/black-ai-conferences-2026",
     "location": "Houston, TX",
     "query": "Black tech conference 2026 OR 2027",
@@ -71,11 +71,11 @@
   },
   "https://afrotech.com/black-tech-conferences-2026": {
     "_tier": "web",
-    "appearances": 17,
+    "appearances": 18,
     "community": "Black Tech",
     "date": "",
     "first_seen": "2026-08-03",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://afrotech.com/black-tech-conferences-2026",
     "location": "",
     "query": "Black tech conference 2026 OR 2027",
@@ -85,11 +85,11 @@
   },
   "https://afrotech.com/companies-at-afrotech-conference-2026": {
     "_tier": "web",
-    "appearances": 7,
+    "appearances": 8,
     "community": "Black Tech",
     "date": "Nov. 2-6",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://afrotech.com/companies-at-afrotech-conference-2026",
     "location": "Houston",
     "query": "AfroTech 2026 OR 2027",
@@ -139,19 +139,6 @@
     "source": "Brave Search API",
     "title": "Founder And CEO Thai Randolph Built The Infrastructure For Creators Pursuing 'Everyday IP Opportunities' - AfroTech | AfroTech"
   },
-  "https://aicodingsummit.com/nyc": {
-    "appearances": 23,
-    "community": "General",
-    "date": "2026-11-16",
-    "first_seen": "2026-06-22",
-    "last_seen": "2026-11-16",
-    "link": "https://aicodingsummit.com/nyc",
-    "location": "New York, NY, U.S.A.",
-    "query": "javascript",
-    "snippet": "AI Coding Summit New York Edition",
-    "source": "Confs.tech",
-    "title": "AI Coding Summit New York Edition"
-  },
   "https://bionova-innovathon.devpost.com/": {
     "_tier": "site",
     "appearances": 5,
@@ -165,6 +152,20 @@
     "snippet": "BioNova Innovathon is a global call to imagination where science meets invention and ideas are shaped into meaningful solutions. It invites participants to look closely at the living world and rethink how technology, biology, and human creativity ...",
     "source": "Brave Search API",
     "title": "Ignite Ideas !! - Devpost - BioNova Innovathon"
+  },
+  "https://cal-hacks-13-0.devpost.com/": {
+    "_tier": "site",
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://cal-hacks-13-0.devpost.com/",
+    "location": "",
+    "query": "black tech hackathon 2026 OR 2027 site:devpost.com",
+    "snippet": "FDE team tech talk; 1:1 mentorship with senior FDEs from the Delta/Frontier Co team || 2nd place: Present your project remotely at a Microsoft Delta/Frontier Co. FDE team tech talk; 1:1 mentorship with senior FDEs from the Microsoft Delta team ...",
+    "source": "Brave Search API",
+    "title": "Cal Hacks 13.0: This year's Cal Hacks is presented by Anthropic, Annapurna Labs, Spacetime, and Hyphenate! Together we'll assemble in SF for a weekend of hacking, friendship, and crazy ideas. - Devpost"
   },
   "https://codefest-2026-colorstackbu.devpost.com/": {
     "_tier": "site",
@@ -196,11 +197,11 @@
   },
   "https://convention.nsbe.org/learn/": {
     "_tier": "web",
-    "appearances": 27,
+    "appearances": 28,
     "community": "Black Tech",
     "date": "",
     "first_seen": "2026-05-30",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://convention.nsbe.org/learn/",
     "location": "Baltimore, Maryland",
     "query": "NSBE convention 2026 OR 2027",
@@ -264,13 +265,27 @@
     "source": "Brave Search API",
     "title": "Welcome - NSBE2026 Convention"
   },
-  "https://dubhacks-2026.devpost.com/": {
+  "https://devpost.com/suchip/challenges": {
     "_tier": "site",
-    "appearances": 3,
+    "appearances": 1,
     "community": "General",
     "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://devpost.com/suchip/challenges",
+    "location": "",
+    "query": "women in tech hackathon 2026 OR 2027 site:devpost.com",
+    "snippet": "An inclusive all-women and non-binary hackathon organized by Penn WiCS!",
+    "source": "Brave Search API",
+    "title": "Suchi Patel's (suchip) software portfolio | Devpost"
+  },
+  "https://dubhacks-2026.devpost.com/": {
+    "_tier": "site",
+    "appearances": 4,
+    "community": "Black Tech",
+    "date": "",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://dubhacks-2026.devpost.com/",
     "location": "",
     "query": "black tech hackathon 2026 OR 2027 site:devpost.com",
@@ -280,11 +295,11 @@
   },
   "https://duwithacks2026.devpost.com/": {
     "_tier": "site",
-    "appearances": 25,
+    "appearances": 26,
     "community": "Women in Tech",
     "date": "",
     "first_seen": "2026-05-30",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://duwithacks2026.devpost.com/",
     "location": "Tech hackathon",
     "query": "women in tech hackathon 2026 OR 2027 site:devpost.com",
@@ -321,11 +336,11 @@
     "title": "Devops conference Events and Things to do in United States"
   },
   "https://events.itrevolution.com/2027-portland/": {
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "2027-05-05",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://events.itrevolution.com/2027-portland/",
     "location": "Portland, OR, U.S.A.",
     "query": "data",
@@ -349,11 +364,11 @@
   },
   "https://hackdavis-2026.devpost.com/": {
     "_tier": "site",
-    "appearances": 9,
+    "appearances": 10,
     "community": "General",
     "date": "May 9th, 2026",
     "first_seen": "2026-08-10",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://hackdavis-2026.devpost.com/",
     "location": "",
     "query": "hbcu hackathon 2026 OR 2027 site:devpost.com",
@@ -377,11 +392,11 @@
   },
   "https://hackharvard2026.devpost.com/": {
     "_tier": "site",
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-11-30",
     "link": "https://hackharvard2026.devpost.com/",
     "location": "",
     "query": "hbcu hackathon 2026 OR 2027 site:devpost.com",
@@ -419,11 +434,11 @@
   },
   "https://hacktech-by-caltech-2026.devpost.com/": {
     "_tier": "site",
-    "appearances": 11,
+    "appearances": 12,
     "community": "General",
     "date": "",
     "first_seen": "2026-06-15",
-    "last_seen": "2026-10-26",
+    "last_seen": "2026-11-30",
     "link": "https://hacktech-by-caltech-2026.devpost.com/",
     "location": "Discord",
     "query": "black tech hackathon 2026 OR 2027 site:devpost.com",
@@ -447,11 +462,11 @@
   },
   "https://hackthenorth2026.devpost.com/": {
     "_tier": "site",
-    "appearances": 4,
+    "appearances": 5,
     "community": "General",
     "date": "",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-11-30",
     "link": "https://hackthenorth2026.devpost.com/",
     "location": "",
     "query": "black tech hackathon 2026 OR 2027 site:devpost.com",
@@ -531,11 +546,11 @@
   },
   "https://imperial-ai-hackathon.devpost.com/": {
     "_tier": "site",
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "November 20",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-30",
     "link": "https://imperial-ai-hackathon.devpost.com/",
     "location": "",
     "query": "women in tech hackathon 2026 OR 2027 site:devpost.com",
@@ -544,11 +559,11 @@
     "title": "Imperial AI Hackathon: Imperial AI Society flagship hackathon: 450+ builders, five AI tracks, cash prizes plus partner credits. Sat 14 - Sun 15 Nov 2026, Huxley Building, Imperial College London. - Devpost"
   },
   "https://info.devpost.com/product/ai-hackathons": {
-    "appearances": 28,
+    "appearances": 29,
     "community": "General",
     "date": "",
     "first_seen": "2026-05-30",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://info.devpost.com/product/ai-hackathons",
     "location": "",
     "query": "black tech",
@@ -557,11 +572,11 @@
     "title": "AI hackathons"
   },
   "https://info.devpost.com/product/devpost-for-teams": {
-    "appearances": 28,
+    "appearances": 29,
     "community": "General",
     "date": "",
     "first_seen": "2026-05-30",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://info.devpost.com/product/devpost-for-teams",
     "location": "",
     "query": "black tech",
@@ -570,11 +585,11 @@
     "title": "Devpost for Teams"
   },
   "https://info.devpost.com/product/public-hackathons": {
-    "appearances": 28,
+    "appearances": 29,
     "community": "General",
     "date": "",
     "first_seen": "2026-05-30",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://info.devpost.com/product/public-hackathons",
     "location": "",
     "query": "black tech",
@@ -626,11 +641,11 @@
   },
   "https://shellhacks-2026.devpost.com/": {
     "_tier": "site",
-    "appearances": 9,
+    "appearances": 10,
     "community": "General",
     "date": "",
     "first_seen": "2026-09-28",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://shellhacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
     "location": "",
     "query": "black tech hackathon 2026 OR 2027 site:devpost.com",
@@ -696,11 +711,11 @@
   },
   "https://ucsc-ai-hackathon.devpost.com/": {
     "_tier": "site",
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://ucsc-ai-hackathon.devpost.com/",
     "location": "",
     "query": "women in tech hackathon 2026 OR 2027 site:devpost.com",
@@ -864,11 +879,11 @@
   },
   "https://www.eventbrite.com/d/ny--new-york/events/": {
     "_tier": "site",
-    "appearances": 2,
+    "appearances": 3,
     "community": "General",
     "date": "",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/d/ny--new-york/events/",
     "location": "",
     "query": "colorstack 2026 OR 2027 site:eventbrite.com",
@@ -934,11 +949,11 @@
   },
   "https://www.eventbrite.com/e/2026-hackaday-superconference-tickets-1996759298814": {
     "_tier": "site",
-    "appearances": 4,
+    "appearances": 5,
     "community": "General",
     "date": "Nov 6th - 8th, 2026",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/2026-hackaday-superconference-tickets-1996759298814",
     "location": "",
     "query": "developer hackathon 2026 OR 2027 site:eventbrite.com",
@@ -988,33 +1003,32 @@
     "source": "Brave Search API",
     "title": "2027 CRBE Summit West Tickets, Tuesday, February 23-Wednesday, February 24, 2027  •  9 AM-4 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/2027-whats-next-for-iitians-opportunities-careers-startups-reinvent-tickets-2005067922130": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/2027-whats-next-for-iitians-opportunities-careers-startups-reinvent-tickets-2005067922130",
+    "location": "",
+    "query": "startup conference",
+    "snippet": "2027: What's Next for IITians? Opportunities. Careers. Startups. Reinvent",
+    "source": "Eventbrite",
+    "title": "2027: What's Next for IITians? Opportunities. Careers. Startups. Reinvent"
+  },
   "https://www.eventbrite.com/e/7th-annual-miami-black-college-expotm-free-tickets-1992458308436": {
     "_tier": "site",
-    "appearances": 5,
+    "appearances": 6,
     "community": "Black Tech",
     "date": "January 23, 2027",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/7th-annual-miami-black-college-expotm-free-tickets-1992458308436",
     "location": "MIami, FL",
     "query": "hbcu tech 2026 OR 2027 site:eventbrite.com",
     "snippet": "Eventbrite - National College Resources Foundation presents 7th Annual Miami Black College Expo™ -FREE - Saturday, January 23, 2027 at William H. Turner Technical Arts High School, MIami, FL. Find event and ticket information.",
     "source": "Brave Search API",
     "title": "7th Annual Miami Black College Expo™ -FREE Tickets, Saturday, January 23, 2027 • 10 AM - 3 PM | Eventbrite"
-  },
-  "https://www.eventbrite.com/e/aectech-boston-2026-tickets-1992075034052": {
-    "_tier": "site",
-    "appearances": 10,
-    "community": "General",
-    "date": "August 20-24",
-    "first_seen": "2026-06-29",
-    "last_seen": "2026-08-31",
-    "link": "https://www.eventbrite.com/e/aectech-boston-2026-tickets-1992075034052",
-    "location": "",
-    "query": "black in tech hackathon 2026 OR 2027 site:eventbrite.com",
-    "snippet": "AECtech+ Boston | 2026 August 20-24: Happy Hour, Workshops, Hackathon Partners: CBT Architects, Speckle, Perkins &amp; Will, and Suffolk.",
-    "source": "Brave Search API",
-    "title": "AECtech+ Boston | 2026 Tickets, Thursday, August 20-Sunday, August 23 • 5 PM-4 PM | Eventbrite"
   },
   "https://www.eventbrite.com/e/aectech-los-angeles-2026-tickets-1986375330084": {
     "_tier": "site",
@@ -1043,6 +1057,19 @@
     "snippet": "Afro Future Summit is the world’s most iconic summit curating an active network of black futurists, investors, tech entrepreneurs, celebrities, politicians and business moguls.",
     "source": "Brave Search API",
     "title": "Afro Future Summit 2026 (6th Annual Edition) Tickets, Tuesday, Jun 30 from 11 am to 1 pm | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/ai-builder-week-tickets-2004116690972": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/ai-builder-week-tickets-2004116690972",
+    "location": "",
+    "query": "lesbians who tech",
+    "snippet": "AI Builder Week",
+    "source": "Eventbrite",
+    "title": "AI Builder Week"
   },
   "https://www.eventbrite.com/e/ai-builders-global-conference-2026-tickets-2002917814099": {
     "_tier": "site",
@@ -1074,17 +1101,30 @@
   },
   "https://www.eventbrite.com/e/ai-ready-startup-accelerator-tickets-2004217891666": {
     "_tier": "site",
-    "appearances": 3,
+    "appearances": 4,
     "community": "General",
     "date": "December 2, 2026",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/ai-ready-startup-accelerator-tickets-2004217891666",
     "location": "New York, NY",
     "query": "startup conference 2026 OR 2027 site:eventbrite.com",
     "snippet": "Eventbrite - Global Startup Ecosystem presents Ai Ready Startup Accelerator - Wednesday, December 2, 2026 at New York, New York, NY. Find event and ticket information.",
     "source": "Brave Search API",
     "title": "Ai Ready Startup Accelerator Tickets, Wednesday, December 2-Friday, December 4  •  9 AM-10 AM | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/ai-seo-geo-online-summit-january-27-2027-tickets-2004774713134": {
+    "appearances": 1,
+    "community": "General",
+    "date": "January 27, 2027",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/ai-seo-geo-online-summit-january-27-2027-tickets-2004774713134",
+    "location": "",
+    "query": "tech conference",
+    "snippet": "AI SEO & GEO Online Summit | January 27, 2027",
+    "source": "Eventbrite",
+    "title": "AI SEO & GEO Online Summit | January 27, 2027"
   },
   "https://www.eventbrite.com/e/ai-techworld-2026-tickets-1804613580799": {
     "_tier": "site",
@@ -1100,19 +1140,46 @@
     "source": "Brave Search API",
     "title": "AI TechWorld 2026 Tickets, Tuesday, September 1-Thursday, September 3  •  8 AM-4 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/all-things-open-2026-tickets-1990317243453": {
+    "_tier": "site",
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/all-things-open-2026-tickets-1990317243453",
+    "location": "",
+    "query": "lgbtq tech conference 2026 OR 2027 site:eventbrite.com",
+    "snippet": "All Things Open is a polyglot technology conference focusing on the tools, processes and people making open source possible.",
+    "source": "Brave Search API",
+    "title": "All Things Open 2026 Tickets, Monday, October 19-Tuesday, October 20 | Eventbrite"
+  },
   "https://www.eventbrite.com/e/america-on-tech-east-coast-info-night-tickets-1992958396212": {
     "_tier": "site",
-    "appearances": 20,
+    "appearances": 21,
     "community": "General",
     "date": "",
     "first_seen": "2026-07-13",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/america-on-tech-east-coast-info-night-tickets-1992958396212",
     "location": "New York City, Los Angeles",
     "query": "girls in tech 2026 OR 2027 site:eventbrite.com",
     "snippet": "High school juniors &amp; seniors (15–19 years old) for the 2026-2027 School Year · New York City, Los Angeles, Miami, and Atlanta · This is a virtual event hosted on Zoom. You’ll receive the link after registering! See more info on our Tech Flex Leaders Program HERE!",
     "source": "Brave Search API",
     "title": "America On Tech East Coast Info Night! Tickets, Wednesday, July 15 • 9 PM - 10 PM UTC | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/austin-tech-mixer-2027-tickets-2004794707939": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/austin-tech-mixer-2027-tickets-2004794707939",
+    "location": "",
+    "query": "tech conference",
+    "snippet": "Austin Tech Mixer 2027",
+    "source": "Eventbrite",
+    "title": "Austin Tech Mixer 2027"
   },
   "https://www.eventbrite.com/e/big-gay-party-monster-ball-brat-vs-monster-tickets-2001418894791": {
     "_tier": "site",
@@ -1144,17 +1211,43 @@
   },
   "https://www.eventbrite.com/e/black-blockchain-summit-student-tickets-tickets-1993014017577": {
     "_tier": "site",
-    "appearances": 7,
+    "appearances": 8,
     "community": "Black Tech",
     "date": "",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/black-blockchain-summit-student-tickets-tickets-1993014017577?aff=ebdssbdestsearch",
     "location": "",
     "query": "black tech conference 2026 OR 2027 site:eventbrite.com",
     "snippet": "The objective of the Black Blockchain Summit is to generate innovative and lasting solutions that disrupt our currently unsustainable position within emergent technologies. We seek to bring lasting prosperity and independence via blockchain ...",
     "source": "Brave Search API",
     "title": "Black Blockchain Summit Student Tickets Tickets, Friday, September 25-Saturday, September 26 • 9 AM-7 PM | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/black-gov-tech-pre-gala-anniversary-tech-mixer-sost-tickets-2004770739248": {
+    "appearances": 1,
+    "community": "Black Tech",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/black-gov-tech-pre-gala-anniversary-tech-mixer-sost-tickets-2004770739248",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "Black Gov Tech | Pre-Gala Anniversary Tech Mixer @ SOST",
+    "source": "Eventbrite",
+    "title": "Black Gov Tech | Pre-Gala Anniversary Tech Mixer @ SOST"
+  },
+  "https://www.eventbrite.com/e/black-gov-tech-winter-holiday-gala-the-innovators-ball-tickets-2002582687727": {
+    "appearances": 1,
+    "community": "Black Tech",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/black-gov-tech-winter-holiday-gala-the-innovators-ball-tickets-2002582687727",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "Black Gov Tech | Winter & Holiday Gala : The Innovators Ball!",
+    "source": "Eventbrite",
+    "title": "Black Gov Tech | Winter & Holiday Gala : The Innovators Ball!"
   },
   "https://www.eventbrite.com/e/business-freedom-legacy-summit-tickets-1995172333157": {
     "_tier": "site",
@@ -1212,6 +1305,19 @@
     "source": "Brave Search API",
     "title": "Circular Tech Expo Tickets, Tuesday 13 October-Wednesday 14 October • 10 AM-4 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/coco-tech-holly-day-party-mixer-st-louis-toy-drive-tesla-showroom-tickets-2005111391147": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/coco-tech-holly-day-party-mixer-st-louis-toy-drive-tesla-showroom-tickets-2005111391147",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "Coco & Tech  Holly Day Party Mixer St. Louis Toy Drive  @Tesla Showroom",
+    "source": "Eventbrite",
+    "title": "Coco & Tech  Holly Day Party Mixer St. Louis Toy Drive  @Tesla Showroom"
+  },
   "https://www.eventbrite.com/e/collide-data-ai-conference-2026-tickets-1901736598359": {
     "_tier": "site",
     "appearances": 1,
@@ -1254,13 +1360,26 @@
     "source": "Brave Search API",
     "title": "DevNetwork [API + Cloud + AI] Hackathon 2026 Tickets, Monday, August 17-Thursday, September 3 • 10 AM-4 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/dream-it-build-it-fund-it-nonprofit-startup-grant-readiness-seminar-tickets-2005092633041": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/dream-it-build-it-fund-it-nonprofit-startup-grant-readiness-seminar-tickets-2005092633041",
+    "location": "",
+    "query": "startup conference",
+    "snippet": "Dream It. Build It. Fund It. | Nonprofit Startup & Grant Readiness Seminar",
+    "source": "Eventbrite",
+    "title": "Dream It. Build It. Fund It. | Nonprofit Startup & Grant Readiness Seminar"
+  },
   "https://www.eventbrite.com/e/durham-black-futures-summit-2026-tickets-2003941624343": {
     "_tier": "site",
-    "appearances": 2,
+    "appearances": 3,
     "community": "Black Tech",
     "date": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/durham-black-futures-summit-2026-tickets-2003941624343",
     "location": "",
     "query": "black tech conference 2026 OR 2027 site:eventbrite.com",
@@ -1283,11 +1402,11 @@
   },
   "https://www.eventbrite.com/e/girls-geek-day-february-28-tickets-1981873573208": {
     "_tier": "site",
-    "appearances": 13,
+    "appearances": 14,
     "community": "General",
     "date": "February 28",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/girls-geek-day-february-28-tickets-1981873573208",
     "location": "Charlottesville, VA",
     "query": "girls in tech 2026 OR 2027 site:eventbrite.com",
@@ -1309,19 +1428,6 @@
     "source": "Brave Search API",
     "title": "Global IT Innovations Summit 2027: Emerging Tech, AI, and Cybersecurity Tickets, Wednesday, February 10-Friday, February 12, 2027 • 8 AM-4 PM | Eventbrite"
   },
-  "https://www.eventbrite.com/e/houston-women-in-tech-founders-professionals-networking-night-tickets-1988408055019": {
-    "appearances": 8,
-    "community": "Women in Tech",
-    "date": "June 20",
-    "first_seen": "2026-05-30",
-    "last_seen": "2026-08-31",
-    "link": "https://www.eventbrite.com/e/houston-women-in-tech-founders-professionals-networking-night-tickets-1988408055019",
-    "location": "Tech",
-    "query": "women developer",
-    "snippet": "Houston Women in Tech: Founders & Professionals Networking Night",
-    "source": "Eventbrite",
-    "title": "Houston Women in Tech: Founders & Professionals Networking Night"
-  },
   "https://www.eventbrite.com/e/houston-women-in-tech-founders-professionals-networking-night-tickets-1990781545192": {
     "_tier": "site",
     "appearances": 4,
@@ -1336,13 +1442,26 @@
     "source": "Brave Search API",
     "title": "Houston Women in Tech: Founders & Professionals Networking Night Tickets, Tuesday 11 August  •  7 PM - 9:30 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/inside-the-2027-tech-job-market-ai-skills-salary-trends-tickets-2005162718669": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/inside-the-2027-tech-job-market-ai-skills-salary-trends-tickets-2005162718669",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "Inside the 2027 Tech Job Market: AI, Skills & Salary Trends",
+    "source": "Eventbrite",
+    "title": "Inside the 2027 Tech Job Market: AI, Skills & Salary Trends"
+  },
   "https://www.eventbrite.com/e/jachacks-sf-tickets-1993869756114": {
     "_tier": "site",
-    "appearances": 5,
+    "appearances": 6,
     "community": "General",
     "date": "",
     "first_seen": "2026-08-24",
-    "last_seen": "2026-09-21",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/jachacks-sf-tickets-1993869756114",
     "location": "",
     "query": "black in tech hackathon 2026 OR 2027 site:eventbrite.com",
@@ -1363,6 +1482,19 @@
     "snippet": "JoinKaty Youth Hacks 2026, a virtual hackathon focused on using technology for social impact https://katy-youth-hacks-2026.devpost.com/",
     "source": "Brave Search API",
     "title": "Katy Youth Hacks 2026 Tickets, Sunday, August 2-Monday, August 3 • 1 AM-1 PM UTC | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/la-women-in-tech-founders-professionals-networking-night-tickets-2004430533684": {
+    "appearances": 1,
+    "community": "Women in Tech",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/la-women-in-tech-founders-professionals-networking-night-tickets-2004430533684",
+    "location": "Tech",
+    "query": "women developer",
+    "snippet": "LA Women in Tech: Founders & Professionals Networking Night",
+    "source": "Eventbrite",
+    "title": "LA Women in Tech: Founders & Professionals Networking Night"
   },
   "https://www.eventbrite.com/e/lgbtq-business-professional-networking-event-south-egremont-ma-tickets-1245086690809": {
     "_tier": "site",
@@ -1421,11 +1553,11 @@
   },
   "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-1993459788891": {
     "_tier": "site",
-    "appearances": 15,
+    "appearances": 16,
     "community": "Women in Tech",
     "date": "August 20",
     "first_seen": "2026-07-13",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-1993459788891",
     "location": "Tech, Fintech",
     "query": "black founders 2026 OR 2027 site:eventbrite.com",
@@ -1462,11 +1594,11 @@
   },
   "https://www.eventbrite.com/e/out-in-tech-sf-bay-area-pride-at-the-sun-sf-happy-hour-2026-tickets-1989428159178": {
     "_tier": "site",
-    "appearances": 6,
+    "appearances": 7,
     "community": "LGBTQ+ Tech",
     "date": "",
     "first_seen": "2026-08-24",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/out-in-tech-sf-bay-area-pride-at-the-sun-sf-happy-hour-2026-tickets-1989428159178",
     "location": "Tech at Midnight Sun for a laid",
     "query": "queer tech 2026 OR 2027 site:eventbrite.com",
@@ -1488,12 +1620,26 @@
     "source": "Brave Search API",
     "title": "Queens Tech + Innovation Challenge: Winner Announcement & Networking Night Tickets, Tuesday, April 28 • 6 PM - 8 PM | Eventbrite"
   },
-  "https://www.eventbrite.com/e/rockit-women-8th-annual-women-in-tech-wit-conference-tickets-1994623085342": {
+  "https://www.eventbrite.com/e/queering-chaos-conversations-queering-music-technology-tickets-1978932364975": {
+    "_tier": "site",
     "appearances": 1,
-    "community": "Women in Tech",
+    "community": "General",
     "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/queering-chaos-conversations-queering-music-technology-tickets-1978932364975",
+    "location": "",
+    "query": "lgbtq tech conference 2026 OR 2027 site:eventbrite.com",
+    "snippet": "In the fourth of five panelist driven conversations led by Dr. Nicole Rawls, queer folks gather to connect &amp; share in these chaotic times.",
+    "source": "Brave Search API",
+    "title": "Queering Chaos Conversations: Queering Music & Technology Tickets, Tue, Jan 20, 2026 at 7:00 PM | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/rockit-women-8th-annual-women-in-tech-wit-conference-tickets-1994623085342": {
+    "appearances": 2,
+    "community": "Women in Tech",
+    "date": "December 8, 2026",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/rockit-women-8th-annual-women-in-tech-wit-conference-tickets-1994623085342",
     "location": "Tech",
     "query": "women in tech conference",
@@ -1531,11 +1677,11 @@
   },
   "https://www.eventbrite.com/e/sf-women-in-tech-founders-professionals-networking-night-tickets-1990781858128": {
     "_tier": "site",
-    "appearances": 4,
+    "appearances": 5,
     "community": "Women in Tech",
     "date": "July 20",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/sf-women-in-tech-founders-professionals-networking-night-tickets-1990781858128",
     "location": "San Francisco, CA",
     "query": "girls in tech 2026 OR 2027 site:eventbrite.com",
@@ -1557,6 +1703,19 @@
     "source": "Brave Search API",
     "title": "SoCal Women's Leadership Summit 2026 Tickets, Wednesday, October 21  •  9 AM - 7 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/startup-business-networking-in-boston-tickets-2004470900422": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/startup-business-networking-in-boston-tickets-2004470900422",
+    "location": "Boston",
+    "query": "startup conference",
+    "snippet": "Startup & Business Networking in Boston",
+    "source": "Eventbrite",
+    "title": "Startup & Business Networking in Boston"
+  },
   "https://www.eventbrite.com/e/startup-job-fair-open-atlas-summit-2026-presented-by-manifest-tickets-1995949037300": {
     "_tier": "site",
     "appearances": 1,
@@ -1570,6 +1729,19 @@
     "snippet": "Meet recruiters, founders &amp; fellow builders at the Open Atlas Job Fair. Aug 21 | 9AM–2PM | Your next role starts here.",
     "source": "Brave Search API",
     "title": "Startup Job Fair @ Open Atlas Summit 2026 (Presented by Manifest) Tickets, Friday, August 21 • 9 AM - 10:30 PM | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/startup-tech-ai-networking-in-nyc-tickets-1999718904073": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-nyc-tickets-1999718904073",
+    "location": "NYC",
+    "query": "queer tech",
+    "snippet": "Startup Tech & AI Networking in NYC",
+    "source": "Eventbrite",
+    "title": "Startup Tech & AI Networking in NYC"
   },
   "https://www.eventbrite.com/e/startup-weekend-2026-oct-16th-18th-tickets-2001938929228": {
     "_tier": "site",
@@ -1585,6 +1757,19 @@
     "source": "Brave Search API",
     "title": "Startup Weekend 2026: Oct 16th-18th Tickets, Friday, October 16  •  5 PM - 10 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/startups-networking-in-nyc-manhattan-tickets-2002195166641": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/startups-networking-in-nyc-manhattan-tickets-2002195166641",
+    "location": "NYC Manhattan",
+    "query": "startup conference",
+    "snippet": "Startups & Networking in NYC Manhattan",
+    "source": "Eventbrite",
+    "title": "Startups & Networking in NYC Manhattan"
+  },
   "https://www.eventbrite.com/e/tech-con-2026-tickets-1982889830862": {
     "_tier": "site",
     "appearances": 1,
@@ -1598,20 +1783,6 @@
     "snippet": "Practical AI, Zero Trust, &amp; VMware migration strategies for MN/WI business leaders. Free event on May 21 at DoubleTree Minneapolis Airport.",
     "source": "Brave Search API",
     "title": "Tech Con 2026 Tickets, Thursday, May 21 • 7:30 AM - 3:30 PM | Eventbrite"
-  },
-  "https://www.eventbrite.com/e/techfeast-2026-tickets-1999205065167": {
-    "_tier": "site",
-    "appearances": 2,
-    "community": "General",
-    "date": "November 28, 2026",
-    "first_seen": "2026-11-02",
-    "last_seen": "2026-11-09",
-    "link": "https://www.eventbrite.com/e/techfeast-2026-tickets-1999205065167?aff=ebdssbdestsearch",
-    "location": "",
-    "query": "tech conference 2026 OR 2027 site:eventbrite.com",
-    "snippet": "On Saturday, November 28, 2026, TechFeast returns to Lagos for an immersive celebration of technology, ideas, people, business, creativity, networking and entertainment. But this year, we&#x27;re making the experience bigger.",
-    "source": "Brave Search API",
-    "title": "Techfeast 2026 Tickets, Saturday, November 28  •  10 AM - 8 PM | Eventbrite"
   },
   "https://www.eventbrite.com/e/techforchange-nonprofit-hackathon-2026-tickets-1985737845350": {
     "_tier": "site",
@@ -1627,6 +1798,33 @@
     "source": "Brave Search API",
     "title": "TechForChange Nonprofit Hackathon 2026 Tickets, Thursday, July 9-Saturday, July 11 • 6 PM-6 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/technology-marketing-summit-2027-sd-networking-events-tickets-1995423763191": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/technology-marketing-summit-2027-sd-networking-events-tickets-1995423763191",
+    "location": "",
+    "query": "developer summit",
+    "snippet": "Technology Marketing Summit 2027 - SD Networking Events",
+    "source": "Eventbrite",
+    "title": "Technology Marketing Summit 2027 - SD Networking Events"
+  },
+  "https://www.eventbrite.com/e/techspo-dubai-2027-technology-expo-internet-mobile-adtech-martech-tickets-1653482824639": {
+    "_tier": "site",
+    "appearances": 1,
+    "community": "General",
+    "date": "September 21 - 22, 2027",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/techspo-dubai-2027-technology-expo-internet-mobile-adtech-martech-tickets-1653482824639?aff=ebdssbdestsearch",
+    "location": "",
+    "query": "tech conference 2026 OR 2027 site:eventbrite.com",
+    "snippet": "TECHSPO Dubai Technology Expo (Internet ~ Mobile ~ AdTech ~ MarTech ~ SaaS) - September 21 - 22, 2027 - Dubai, UAE",
+    "source": "Brave Search API",
+    "title": "TECHSPO Dubai 2027 Technology Expo (Internet ~ Mobile ~ AdTech ~ MarTech) Tickets, Tuesday, September 21-Wednesday, September 22, 2027  •  9 AM-4 PM | Eventbrite"
+  },
   "https://www.eventbrite.com/e/techspo-san-antonio-2026-technology-expo-adtech-martech-tickets-1653498842549": {
     "_tier": "site",
     "appearances": 7,
@@ -1641,27 +1839,13 @@
     "source": "Brave Search API",
     "title": "TECHSPO San Antonio 2026 Technology Expo (AdTech ~ MarTech) Tickets, Thu, Oct 29, 2026 at 9:00 AM | Eventbrite"
   },
-  "https://www.eventbrite.com/e/techspo-san-francisco-2026-technology-expo-internet-mobile-adtech-tickets-1653541480079": {
-    "_tier": "site",
-    "appearances": 2,
-    "community": "General",
-    "date": "June 16 - 17, 2026",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.eventbrite.com/e/techspo-san-francisco-2026-technology-expo-internet-mobile-adtech-tickets-1653541480079",
-    "location": "San Francisco, CA",
-    "query": "tech conference 2026 OR 2027 site:eventbrite.com",
-    "snippet": "TECHSPO San Francisco Technology Expo (Internet ~ Mobile ~ AdTech ~ MarTech ~ SaaS) - June 16 - 17, 2026 - San Francisco, CA",
-    "source": "Brave Search API",
-    "title": "TECHSPO San Francisco 2026 Technology Expo (Internet ~ Mobile ~ AdTech) Tickets, Tuesday, June 16-Wednesday, June 17 • 9 AM-4 PM | Eventbrite"
-  },
   "https://www.eventbrite.com/e/the-black-blockchain-summit-tickets-1981907751436": {
     "_tier": "site",
-    "appearances": 27,
+    "appearances": 28,
     "community": "Black Tech",
     "date": "September 25th - 26th, 2026",
     "first_seen": "2026-05-30",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/the-black-blockchain-summit-tickets-1981907751436",
     "location": "Read more",
     "query": "black tech conference 2026 OR 2027 site:eventbrite.com",
@@ -1682,6 +1866,20 @@
     "snippet": "Three days of Microsoft Azure and AI content for developers, architects, and IT pros. St. Charles, MO.",
     "source": "Brave Search API",
     "title": "The Cloud & AI Summit 2026 Tickets, Wednesday, September 30-Friday, October 2 • 7:30 AM-5 PM | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/the-showcase-emerging-developer-academy-2026-tickets-2004553987939": {
+    "_tier": "site",
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/the-showcase-emerging-developer-academy-2026-tickets-2004553987939?aff=ebdssbpointsofinterest",
+    "location": "",
+    "query": "developer conference 2026 OR 2027 site:eventbrite.com",
+    "snippet": "Six teams of emerging Memphis developers pitch real housing projects to a panel of judges. Hosted by Alliance for Housing Progress. ... The Showcase is the graduation event for the Class of 2026 of the Emerging Developer Academy, the developer ...",
+    "source": "Brave Search API",
+    "title": "The Showcase | Emerging Developer Academy 2026 Tickets, Tuesday, December 8  •  12 PM - 4 PM | Eventbrite"
   },
   "https://www.eventbrite.com/e/the-small-business-tech-empowerment-summit-tickets-1991486763519": {
     "_tier": "site",
@@ -1710,6 +1908,19 @@
     "snippet": "ByUniversity Hackathon Series (UHS) Follow · Tshwane University of TechnologyGa-Rankuwa, GP · Sunday, September 20-Tuesday, September 22 · View all event details · Sales ended ·",
     "source": "Brave Search API",
     "title": "TSHWANE VARSITY HACKATHON (TVH) 2026 Tickets, Sunday, September 20-Tuesday, September 22 | Eventbrite"
+  },
+  "https://www.eventbrite.com/e/usa-ai-summit-tickets-1990056400264": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/usa-ai-summit-tickets-1990056400264",
+    "location": "",
+    "query": "black developer summit",
+    "snippet": "USA AI Summit",
+    "source": "Eventbrite",
+    "title": "USA AI Summit"
   },
   "https://www.eventbrite.com/e/venice-startup-and-tech-mixer-2026-tickets-2003781721068": {
     "appearances": 1,
@@ -1751,6 +1962,19 @@
     "source": "Brave Search API",
     "title": "Woman Dare to Live Inspire 2026 Women's Summit Tickets, Multiple dates | Eventbrite"
   },
+  "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-houston-tickets-2005533917936": {
+    "appearances": 1,
+    "community": "General",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-houston-tickets-2005533917936",
+    "location": "",
+    "query": "women developer",
+    "snippet": "Women in AI, Tech & Digital Innovation Networking Houston",
+    "source": "Eventbrite",
+    "title": "Women in AI, Tech & Digital Innovation Networking Houston"
+  },
   "https://www.eventbrite.com/e/women-in-design-conference-2027-tickets-2004149374730": {
     "appearances": 1,
     "community": "General",
@@ -1766,11 +1990,11 @@
   },
   "https://www.eventbrite.com/e/women-in-tech-and-ai-silicon-valley-tickets-2003192103506": {
     "_tier": "site",
-    "appearances": 6,
+    "appearances": 7,
     "community": "Women in Tech",
     "date": "July 22, 2027",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/women-in-tech-and-ai-silicon-valley-tickets-2003192103506",
     "location": "Palo Alto, CA",
     "query": "women in tech conference 2026 OR 2027 site:eventbrite.com",
@@ -1780,11 +2004,11 @@
   },
   "https://www.eventbrite.com/e/women-in-tech-and-ai-summit-nyc-tickets-2003154508057": {
     "_tier": "site",
-    "appearances": 6,
+    "appearances": 7,
     "community": "Women in Tech",
     "date": "June 24, 2027",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/women-in-tech-and-ai-summit-nyc-tickets-2003154508057",
     "location": "New York, NY",
     "query": "women in tech conference 2026 OR 2027 site:eventbrite.com",
@@ -1808,11 +2032,11 @@
   },
   "https://www.eventbrite.com/e/women-in-tech-london-summit-tickets-1900030475299": {
     "_tier": "site",
-    "appearances": 12,
+    "appearances": 13,
     "community": "Women in Tech",
     "date": "August 20",
     "first_seen": "2026-09-07",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/women-in-tech-london-summit-tickets-1900030475299",
     "location": "Tech EMEA Event Series presents",
     "query": "women in tech conference 2026 OR 2027 site:eventbrite.com",
@@ -1820,13 +2044,39 @@
     "source": "Brave Search API",
     "title": "Women in Tech London Summit Tickets, Friday 21 August • 9 AM - 6 PM | Eventbrite"
   },
+  "https://www.eventbrite.com/e/women-in-tech-miami-2027-tickets-2003680201420": {
+    "appearances": 1,
+    "community": "Women in Tech",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/women-in-tech-miami-2027-tickets-2003680201420",
+    "location": "Tech Miami",
+    "query": "women in tech conference",
+    "snippet": "Women in Tech Miami 2027",
+    "source": "Eventbrite",
+    "title": "Women in Tech Miami 2027"
+  },
+  "https://www.eventbrite.com/e/women-in-tech-sf-2027-tickets-2003680049967": {
+    "appearances": 1,
+    "community": "Women in Tech",
+    "date": "",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/women-in-tech-sf-2027-tickets-2003680049967",
+    "location": "Tech SF",
+    "query": "women in tech conference",
+    "snippet": "Women in Tech SF 2027",
+    "source": "Eventbrite",
+    "title": "Women in Tech SF 2027"
+  },
   "https://www.eventbrite.com/e/women-in-tech-summit-june-3-tickets-1990528170341": {
     "_tier": "site",
-    "appearances": 20,
+    "appearances": 21,
     "community": "Women in Tech",
     "date": "JUNE 3",
     "first_seen": "2026-07-13",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "link": "https://www.eventbrite.com/e/women-in-tech-summit-june-3-tickets-1990528170341",
     "location": "New York, NY",
     "query": "women in tech conference 2026 OR 2027 site:eventbrite.com",
@@ -1848,19 +2098,19 @@
     "source": "Brave Search API",
     "title": "Women In Technology (WIT) Virtual Event Tickets, Tue, Mar 3, 2026 at 12:00 PM | Eventbrite"
   },
-  "https://www.eventbrite.com/e/womenhack-austin-august-12-2026-tickets-1995970887655": {
+  "https://www.eventbrite.com/e/workshop-color-theory-basics-2-day-tickets-1996640415230": {
     "_tier": "site",
-    "appearances": 3,
+    "appearances": 1,
     "community": "General",
     "date": "",
-    "first_seen": "2026-08-17",
-    "last_seen": "2026-08-31",
-    "link": "https://www.eventbrite.com/e/womenhack-austin-august-12-2026-tickets-1995970887655",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.eventbrite.com/e/workshop-color-theory-basics-2-day-tickets-1996640415230",
     "location": "",
-    "query": "lesbians who tech 2026 OR 2027 site:eventbrite.com",
-    "snippet": "Get an insider&#x27;s perspective on the various technologies and projects that companies are working on, with the opportunity to meet engineers, managers, and even CTOs in person.",
+    "query": "colorstack 2026 OR 2027 site:eventbrite.com",
+    "snippet": "This two-day workshop is designed for the amateur artist who needs to solidify the fundamental elements and structures of color knowledge",
     "source": "Brave Search API",
-    "title": "WomenHack - Austin - August 12, 2026 Tickets, Wednesday, August 12-Thursday, August 13 • 11 PM-1 AM UTC | Eventbrite"
+    "title": "Workshop | Color Theory Basics 2-Day Tickets, Thursday, September 24  •  10:30 AM - 1:30 PM | Eventbrite"
   },
   "https://www.meetup.com/a11ybay/events/316073046/": {
     "appearances": 1,
@@ -1901,19 +2151,6 @@
     "source": "Meetup",
     "title": "Tech Pulse 2030 Chicago"
   },
-  "https://www.meetup.com/ai-arizona/events/315667990/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 11",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/ai-arizona/events/315667990/?recId=bcdbbcc3-7326-47f2-a22b-dafda0328290&recSource=event-search&searchId=817174fb-5cb7-4ffb-9141-901843cf2ca5&eventOrigin=find_page%24inPerson",
-    "location": "AZ Dinner, Networking",
-    "query": "women in tech conference",
-    "snippet": "AI in AZ Dinner, Networking, Training - Sep 11\nFri, Sep 11 · 4:00 PM MST\nby AI Arizona\n5.0\n30 attendees",
-    "source": "Meetup",
-    "title": "AI in AZ Dinner, Networking, Training - Sep 11"
-  },
   "https://www.meetup.com/ai-arizona/events/316567543/": {
     "appearances": 1,
     "community": "General",
@@ -1940,19 +2177,6 @@
     "source": "Meetup",
     "title": "NVIDIA GTC, Washington, DC"
   },
-  "https://www.meetup.com/ai-for-entrepreneurs-and-business-leaders/events/315433989/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 17",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/ai-for-entrepreneurs-and-business-leaders/events/315433989/?recId=f1199600-58cd-487d-ad0a-9764e1a55f5a&recSource=event-search&searchId=257dafbd-9258-49d1-afc0-9e5d30dde57e&eventOrigin=find_page%24inPerson",
-    "location": "Thu, Sep",
-    "query": "lgbtq tech",
-    "snippet": "AI Ask Us Anything\nMonthly · Thu, Sep 17 · 3:00 PM MST\nby AI for Entrepreneurs and Business Leaders\n4.6\n7 attendees",
-    "source": "Meetup",
-    "title": "AI Ask Us Anything"
-  },
   "https://www.meetup.com/ai-for-entrepreneurs-and-business-leaders/events/317017816/": {
     "appearances": 1,
     "community": "General",
@@ -1978,19 +2202,6 @@
     "snippet": "SF's Biggest Professional Networking Mixer - Entrepreneur, Tech & Game-Changers\nMon, Oct 26 · 6:00 PM PDT\nby AI Professionals San Francisco\n4.7\n13 attendees",
     "source": "Meetup",
     "title": "SF's Biggest Professional Networking Mixer - Entrepreneur, Tech & Game-Changers"
-  },
-  "https://www.meetup.com/aicollective/events/315644272/": {
-    "appearances": 2,
-    "community": "General",
-    "date": "Sep 3",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/aicollective/events/315644272/?recId=013e0d55-6eb1-45bc-97df-25c5c00b1af3&recSource=event-search&searchId=7f0abadb-e03a-43d6-8f14-00536b7bf5d1&eventOrigin=find_page%24inPerson",
-    "location": "Sep",
-    "query": "black tech conference",
-    "snippet": "Pollack Cinema - AI Film 3 showcase event\nEvery two weeks on Thu · Sep 3 · 6:00 PM MST\nby AI Technology, Film, Art, and Music Meetup Group\n4.7\n4 attendees",
-    "source": "Meetup",
-    "title": "Pollack Cinema - AI Film 3 showcase event"
   },
   "https://www.meetup.com/aicollective/events/316822913/": {
     "appearances": 1,
@@ -2056,6 +2267,19 @@
     "snippet": "(Sunnyvale) AI Night with AWS, Anthropic\nTue, Nov 10 · 4:30 PM PST\nby SF/Bay AI Developers Group\n4.4\n8 attendees",
     "source": "Meetup",
     "title": "(Sunnyvale) AI Night with AWS, Anthropic"
+  },
+  "https://www.meetup.com/aix-at-refraction-innovation-hub/events/317513501/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 10",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/aix-at-refraction-innovation-hub/events/317513501/?recId=d8cf8191-9cbb-4826-b7e6-35bb91973e0a&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "Thu, Dec",
+    "query": "black tech conference",
+    "snippet": "The Refraction AI Exchange\nMonthly · Thu, Dec 10 · 9:00 AM EST\nby The Refraction AI Exchange\n4 attendees",
+    "source": "Meetup",
+    "title": "The Refraction AI Exchange"
   },
   "https://www.meetup.com/artificial-intelligence-deep-learning/events/316308570/": {
     "appearances": 1,
@@ -2173,45 +2397,6 @@
     "snippet": "7 seats left\nFrontier Mixer\nThu, Nov 12 · 6:30 PM MST\nby Arizona Frontier Technology Initiative\n3 attendees",
     "source": "Meetup",
     "title": "7 seats left"
-  },
-  "https://www.meetup.com/aztechtuesday/events/316134644/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 15",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/aztechtuesday/events/316134644/?recId=a2954222-07f6-4622-ae13-c6172a91da47&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "",
-    "query": "black tech conference",
-    "snippet": "Tech Tuesday - Happy Hour #16\nTue, Sep 15 · 9:00 PM MST\nby AZ Tech Tuesday\n4.9\n4 attendees",
-    "source": "Meetup",
-    "title": "Tech Tuesday - Happy Hour #16"
-  },
-  "https://www.meetup.com/aztechtuesday/events/316243714/": {
-    "appearances": 2,
-    "community": "General",
-    "date": "Sep 1",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/aztechtuesday/events/316243714/?recId=013e0d55-6eb1-45bc-97df-25c5c00b1af3&recSource=event-search&searchId=7f0abadb-e03a-43d6-8f14-00536b7bf5d1&eventOrigin=find_page%24inPerson",
-    "location": "",
-    "query": "black tech conference",
-    "snippet": "Tech Tuesday – Happy Hour #14\nTue, Sep 1 · 5:30 PM MST\nby AZ Tech Tuesday\n4.9\n9 attendees",
-    "source": "Meetup",
-    "title": "Tech Tuesday – Happy Hour #14"
-  },
-  "https://www.meetup.com/aztechtuesday/events/316243722/": {
-    "appearances": 2,
-    "community": "General",
-    "date": "Sep 8",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/aztechtuesday/events/316243722/?recId=013e0d55-6eb1-45bc-97df-25c5c00b1af3&recSource=event-search&searchId=7f0abadb-e03a-43d6-8f14-00536b7bf5d1&eventOrigin=find_page%24inPerson",
-    "location": "",
-    "query": "black tech conference",
-    "snippet": "Tech Tuesday – Happy Hour #15\nTue, Sep 8 · 5:30 PM MST\nby AZ Tech Tuesday\n4.9\n8 attendees",
-    "source": "Meetup",
-    "title": "Tech Tuesday – Happy Hour #15"
   },
   "https://www.meetup.com/aztechtuesday/events/316976445/": {
     "appearances": 1,
@@ -2499,19 +2684,6 @@
     "source": "Meetup",
     "title": "AI Builders Night"
   },
-  "https://www.meetup.com/codephx/events/316267839/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 14",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/codephx/events/316267839/?recId=4ca27f3c-9e2f-433e-9ba2-8ff1e409c0ce&recSource=event-search&searchId=257dafbd-9258-49d1-afc0-9e5d30dde57e&eventOrigin=find_page%24inPerson",
-    "location": "Mon, Sep",
-    "query": "lgbtq tech",
-    "snippet": "Tacos+Tech\nMonthly · Mon, Sep 14 · 6:00 PM MST\nby CODEPHX\n4.7\n2 attendees",
-    "source": "Meetup",
-    "title": "Tacos+Tech"
-  },
   "https://www.meetup.com/content-creators-influencers-youtubers-sales/events/317067410/": {
     "appearances": 1,
     "community": "General",
@@ -2524,19 +2696,6 @@
     "snippet": "Content Creator Social & Mastermind\nTue, Nov 17 · 7:30 PM EST\nby Content Creators | Influencers | Tech Sales | Marketing\n4.3\n5 attendees",
     "source": "Meetup",
     "title": "Content Creator Social & Mastermind"
-  },
-  "https://www.meetup.com/cracked-claude-cowork-and-codex-club/events/316178304/": {
-    "appearances": 2,
-    "community": "General",
-    "date": "Sep 1",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/cracked-claude-cowork-and-codex-club/events/316178304/?recId=017abf47-7c2a-4bb2-a68a-9f8ca7af7f9d&recSource=event-search&searchId=7f0abadb-e03a-43d6-8f14-00536b7bf5d1&eventOrigin=find_page%24inPerson",
-    "location": "",
-    "query": "black tech conference",
-    "snippet": "Grok Lead Finder Deep Dive\nTue, Sep 1 · 5:30 PM MST\nby Cracked Claude Cowork and Codex Club (AI Networking)\n4.8\n1 attendee",
-    "source": "Meetup",
-    "title": "Grok Lead Finder Deep Dive"
   },
   "https://www.meetup.com/cracked-claude-cowork-and-codex-club/events/316397490/": {
     "appearances": 1,
@@ -2564,19 +2723,6 @@
     "source": "Meetup",
     "title": "ODSC AI West 2026 | San Francisco/Virtual"
   },
-  "https://www.meetup.com/dataphx/events/316104909/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 14",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/dataphx/events/316104909/?recId=d82729e0-3bc9-43d1-9a05-19aa97f440d0&recSource=event-search&searchId=817174fb-5cb7-4ffb-9141-901843cf2ca5&eventOrigin=find_page%24inPerson",
-    "location": "Mon, Sep",
-    "query": "women in tech conference",
-    "snippet": "Tacos+Tech\nMonthly · Mon, Sep 14 · 6:00 PM MST\nby DATAPHX\n4.7\n5 attendees",
-    "source": "Meetup",
-    "title": "Tacos+Tech"
-  },
   "https://www.meetup.com/dc-cto-club/events/317108797/": {
     "appearances": 1,
     "community": "General",
@@ -2589,6 +2735,19 @@
     "snippet": "Confidential Computing: Trust No One, Not Even the Cloud\nWed, Nov 18 · 7:30 AM EST\nby DC CTO Club\n4.8\n29 attendees",
     "source": "Meetup",
     "title": "Confidential Computing: Trust No One, Not Even the Cloud"
+  },
+  "https://www.meetup.com/dc-cto-club/events/317196293/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 16",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/dc-cto-club/events/317196293/?recId=d8cf8191-9cbb-4826-b7e6-35bb91973e0a&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "The Meter Is Always Running: FinOps in the Age of AI\nWed, Dec 16 · 7:30 AM EST\nby DC CTO Club\n4.8\n22 attendees",
+    "source": "Meetup",
+    "title": "The Meter Is Always Running: FinOps in the Age of AI"
   },
   "https://www.meetup.com/dc-marketing-tech-talks/events/316172438/": {
     "appearances": 1,
@@ -2604,11 +2763,11 @@
     "title": "Can AI Build a Better B2B Pipeline? MarTech Demo Day"
   },
   "https://www.meetup.com/dctechai/events/317139787/": {
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "Nov 18",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-30",
     "link": "https://www.meetup.com/dctechai/events/317139787/?recId=a527fdb9-cd69-4ad7-ac2f-c9b78eb80421&recSource=event-search&searchId=7abfb1f4-e4d8-4e5f-b8ae-ac7c80a98797&eventOrigin=find_page%24inPerson",
     "location": "",
     "query": "black tech conference",
@@ -2655,19 +2814,6 @@
     "source": "Meetup",
     "title": "SaltStack: Configuration Management From Cloud Images to Developer Desktops"
   },
-  "https://www.meetup.com/entrepreneurs-of-arizona-investors-founders-startups-ceo/events/316086038/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 1",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/entrepreneurs-of-arizona-investors-founders-startups-ceo/events/316086038/?recId=a2954222-07f6-4622-ae13-c6172a91da47&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "Arizona Beyond Networking",
-    "query": "black tech conference",
-    "snippet": "Premier Business Event in Arizona Beyond Networking\nEvery Tue · Sep 1 · 8:30 AM MST\nby Entrepreneurs Of Arizona, Investors, Founders, Startups, CEO\n4.9\n1 attendee",
-    "source": "Meetup",
-    "title": "Premier Business Event in Arizona Beyond Networking"
-  },
   "https://www.meetup.com/entrepreneurs-of-arizona-investors-founders-startups-ceo/events/316780855/": {
     "appearances": 1,
     "community": "General",
@@ -2681,19 +2827,6 @@
     "source": "Meetup",
     "title": "Premier Business Event in Arizona Beyond Networking"
   },
-  "https://www.meetup.com/entrepreneurship-alliances/events/315975783/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 1",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/entrepreneurship-alliances/events/315975783/?recId=a2954222-07f6-4622-ae13-c6172a91da47&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "Sep",
-    "query": "black tech conference",
-    "snippet": "3 seats left\n#1 Meetup for Founders, CEOs, Startups, Investors, Inventors, Beyond Networking\nEvery Tue · Sep 1 · 8:30 AM MST\nby Networking for Entrepreneurs Inventors Solopreneurs Startup\n4.7\n1 attendee",
-    "source": "Meetup",
-    "title": "3 seats left"
-  },
   "https://www.meetup.com/entrepreneurship-alliances/events/316780856/": {
     "appearances": 1,
     "community": "General",
@@ -2706,45 +2839,6 @@
     "snippet": "1 seat left\n#1 Meetup for Founders, CEOs, Startups, Investors, Inventors, Beyond Networking\nEvery Tue · Oct 20 · 8:30 AM MST\nby Networking for Entrepreneurs Inventors Solopreneurs Startup\n4.7\n3 attendees",
     "source": "Meetup",
     "title": "1 seat left"
-  },
-  "https://www.meetup.com/etcarizona/events/316348237/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 9",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/etcarizona/events/316348237/?recId=8a9d0423-8b6d-475b-af5f-f673a1169d81&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "Phoenix, AZ",
-    "query": "black tech conference",
-    "snippet": "The CLARITY Act — Arizona Day of Action | Workshop Wednesday · Phoenix, AZ\nWed, Sep 9 · 6:00 PM MST\nby Emerging Tech Center\n4.8\n1 attendee",
-    "source": "Meetup",
-    "title": "The CLARITY Act — Arizona Day of Action | Workshop Wednesday · Phoenix, AZ"
-  },
-  "https://www.meetup.com/etcarizona/events/316348305/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "September 5",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/etcarizona/events/316348305/?recId=a2954222-07f6-4622-ae13-c6172a91da47&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "Phoenix Web",
-    "query": "black tech conference",
-    "snippet": "Social Saturday · Phoenix Web3 & Crypto Community Meetup · September 5\nSat, Sep 5 · 6:00 PM MST\nby Emerging Tech Center\n4.8\n1 attendee",
-    "source": "Meetup",
-    "title": "Social Saturday · Phoenix Web3 & Crypto Community Meetup · September 5"
-  },
-  "https://www.meetup.com/etcarizona/events/316348330/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 19",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/etcarizona/events/316348330/?recId=a2954222-07f6-4622-ae13-c6172a91da47&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "Emerging Tech",
-    "query": "black tech conference",
-    "snippet": "The Power of Advocacy in Emerging Tech · with AI Film 3 · Social Saturday\nSat, Sep 19 · 6:00 PM MST\nby Emerging Tech Center\n4.8\n1 attendee",
-    "source": "Meetup",
-    "title": "The Power of Advocacy in Emerging Tech · with AI Film 3 · Social Saturday"
   },
   "https://www.meetup.com/etcarizona/events/316348355/": {
     "appearances": 2,
@@ -2889,19 +2983,6 @@
     "source": "Meetup",
     "title": "One Way Summit"
   },
-  "https://www.meetup.com/inventors-startups-1-community-where-entrepreneurs-align/events/316086029/": {
-    "appearances": 1,
-    "community": "General",
-    "date": "Sep 1",
-    "first_seen": "2026-08-31",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/inventors-startups-1-community-where-entrepreneurs-align/events/316086029/?recId=8a9d0423-8b6d-475b-af5f-f673a1169d81&recSource=event-search&searchId=81f58fc2-9d72-4255-ab5f-15987cd56c3b&eventOrigin=find_page%24inPerson",
-    "location": "Sep",
-    "query": "black tech conference",
-    "snippet": "8 seats left\nInventors & Startups #1 Community 'Where Entrepreneurs Align ROUNDtable\nEvery Tue · Sep 1 · 8:30 AM MST\nby Startups Inventors Investors CEO Founders Arizona Networking\n1 attendee",
-    "source": "Meetup",
-    "title": "8 seats left"
-  },
   "https://www.meetup.com/inventors-startups-1-community-where-entrepreneurs-align/events/316780847/": {
     "appearances": 1,
     "community": "General",
@@ -2940,6 +3021,32 @@
     "snippet": "AI for Outlook + Lessons from creating an AI multimedia platform\nTue, Oct 13 · 5:30 PM CDT\nby Digital Delivery Chicago (formerly Chicago JavaScript)\n4.6\n24 attendees",
     "source": "Meetup",
     "title": "AI for Outlook + Lessons from creating an AI multimedia platform"
+  },
+  "https://www.meetup.com/lafrancophonie/events/317581547/": {
+    "appearances": 1,
+    "community": "Women in Tech",
+    "date": "Dec 7",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/lafrancophonie/events/317581547/?recId=d8cf8191-9cbb-4826-b7e6-35bb91973e0a&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "Tech Lunch",
+    "query": "black tech conference",
+    "snippet": "Women in Tech Lunch & Networking\nMon, Dec 7 · 12:00 PM EST\nby La Francophonie - It's a French-Speaking World! Discover it!\n4.3\n4 attendees",
+    "source": "Meetup",
+    "title": "Women in Tech Lunch & Networking"
+  },
+  "https://www.meetup.com/loudoun-cybertech/events/317472945/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 1",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/loudoun-cybertech/events/317472945/?recId=bdc5ca14-3d83-4d9c-9aeb-97383a77bf7c&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "Review",
+    "query": "black tech conference",
+    "snippet": "AI in Review: Lessons from 2026 and What's Ahead in 2027\nTue, Dec 1 · 5:30 PM EST\nby Loudoun CyberTech\n4.7\n59 attendees",
+    "source": "Meetup",
+    "title": "AI in Review: Lessons from 2026 and What's Ahead in 2027"
   },
   "https://www.meetup.com/meetup-group-pudwprfc/events/316416603/": {
     "appearances": 1,
@@ -3059,11 +3166,11 @@
     "title": "Monthly Game Dev Meetup!"
   },
   "https://www.meetup.com/novagamedevs/events/316286530/": {
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "Dec 6",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-30",
     "link": "https://www.meetup.com/novagamedevs/events/316286530/?recId=984fe5f6-4581-44b0-82bb-46c7ca5a0089&recSource=event-search&searchId=074bfbe4-f0d8-43c6-9d62-b8d81696d576&eventOrigin=find_page%24inPerson",
     "location": "Sun, Dec",
     "query": "developer conference",
@@ -3072,11 +3179,11 @@
     "title": "Monthly Game Dev Meetup!"
   },
   "https://www.meetup.com/novagamedevs/events/316976292/": {
-    "appearances": 1,
+    "appearances": 2,
     "community": "General",
     "date": "Dec 12",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-30",
     "link": "https://www.meetup.com/novagamedevs/events/316976292/?recId=984fe5f6-4581-44b0-82bb-46c7ca5a0089&recSource=event-search&searchId=074bfbe4-f0d8-43c6-9d62-b8d81696d576&eventOrigin=find_page%24inPerson",
     "location": "",
     "query": "developer conference",
@@ -3266,6 +3373,19 @@
     "source": "Meetup",
     "title": "November Meeting TBD"
   },
+  "https://www.meetup.com/producttank-nova/events/317568523/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 10",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/producttank-nova/events/317568523/?recId=5d9ab37e-61e2-43d6-8625-cf916c24675c&recSource=event-search&searchId=4ee37b94-de0b-412e-80ee-b0a5df09e20c&eventOrigin=find_page%24inPerson",
+    "location": "",
+    "query": "developer conference",
+    "snippet": "Product Therapy: PM Agentathon\nThu, Dec 10 · 6:30 PM EST\nby ProductTank NoVA\n4.5\n4 attendees",
+    "source": "Meetup",
+    "title": "Product Therapy: PM Agentathon"
+  },
   "https://www.meetup.com/projects-for-developers-cs-majors-and-ux-designers/events/316031998/": {
     "appearances": 1,
     "community": "General",
@@ -3278,19 +3398,6 @@
     "snippet": "Find a Startup to Help or Join\nMonthly · Thu, Nov 19 · 6:00 PM EST\nby Projects for Developers and UX Designers\n4.5\n9 attendees",
     "source": "Meetup",
     "title": "Find a Startup to Help or Join"
-  },
-  "https://www.meetup.com/protectphx/events/314852190/": {
-    "appearances": 2,
-    "community": "General",
-    "date": "Sep 14",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/protectphx/events/314852190/?recId=017abf47-7c2a-4bb2-a68a-9f8ca7af7f9d&recSource=event-search&searchId=7f0abadb-e03a-43d6-8f14-00536b7bf5d1&eventOrigin=find_page%24inPerson",
-    "location": "Mon, Sep",
-    "query": "black tech conference",
-    "snippet": "Tacos+Tech\nMonthly · Mon, Sep 14 · 6:00 PM MST\nby PROTECTPHX\n4.7\n3 attendees",
-    "source": "Meetup",
-    "title": "Tacos+Tech"
   },
   "https://www.meetup.com/protectphx/events/314852193/": {
     "appearances": 1,
@@ -3981,18 +4088,70 @@
     "source": "Meetup",
     "title": "Phoenix Build Your Network Gay Men"
   },
-  "https://www.meetup.com/webdesignersdevelopers/events/316176794/": {
-    "appearances": 2,
+  "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638095/": {
+    "appearances": 1,
     "community": "General",
-    "date": "Sep 7",
-    "first_seen": "2026-08-24",
-    "last_seen": "2026-08-31",
-    "link": "https://www.meetup.com/webdesignersdevelopers/events/316176794/?recId=0b1dfc52-108f-4e46-9c79-8a2fa1461968&recSource=event-search&searchId=fa1beeba-7132-4edb-ba71-c2c962e6566c&eventOrigin=find_page%24inPerson",
-    "location": "Mon, Sep",
-    "query": "developer conference",
-    "snippet": "Round Table\nMonthly · Mon, Sep 7 · 6:30 PM MST\nby Web Design & Development Meetup Group\n4.7\n1 attendee",
+    "date": "Nov 30",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638095/?recId=bdc5ca14-3d83-4d9c-9aeb-97383a77bf7c&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "How to Build AI Skills For Your Career in 2027\nMon, Nov 30 · 6:00 PM EST\nby Washington DC Startup: Idea to IPO\n4.3\n1 attendee",
     "source": "Meetup",
-    "title": "Round Table"
+    "title": "How to Build AI Skills For Your Career in 2027"
+  },
+  "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638225/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 1",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638225/?recId=bdc5ca14-3d83-4d9c-9aeb-97383a77bf7c&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "How to Become the Leader Organizations Want to Promote\nTue, Dec 1 · 6:00 PM EST\nby Washington DC Startup: Idea to IPO\n4.3\n1 attendee",
+    "source": "Meetup",
+    "title": "How to Become the Leader Organizations Want to Promote"
+  },
+  "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638464/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 2",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638464/?recId=bdc5ca14-3d83-4d9c-9aeb-97383a77bf7c&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "2 Hours to Freedom: Build an AI Agent with Claude\nWed, Dec 2 · 5:00 PM EST\nby Washington DC Startup: Idea to IPO\n4.3\n1 attendee",
+    "source": "Meetup",
+    "title": "2 Hours to Freedom: Build an AI Agent with Claude"
+  },
+  "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638513/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 3",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638513/?recId=eca882db-b2a6-45c5-9aa2-e4547f60652f&recSource=event-search&searchId=2fb30543-4a47-448f-af75-61ce966f2940&eventOrigin=find_page%24inPerson",
+    "location": "One Weekend",
+    "query": "women in tech conference",
+    "snippet": "How to Build a Side Hustle With AI in One Weekend\nThu, Dec 3 · 7:00 PM EST\nby Washington DC Startup: Idea to IPO\n4.3\n1 attendee",
+    "source": "Meetup",
+    "title": "How to Build a Side Hustle With AI in One Weekend"
+  },
+  "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638562/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 10",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/washington-dc-startup-idea-to-ipo/events/317638562/?recId=bdc5ca14-3d83-4d9c-9aeb-97383a77bf7c&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "One Weekend",
+    "query": "black tech conference",
+    "snippet": "How to Build an eBay Reselling Side Hustle with AI in One Weekend\nThu, Dec 10 · 6:00 PM EST\nby Washington DC Startup: Idea to IPO\n4.3\n1 attendee",
+    "source": "Meetup",
+    "title": "How to Build an eBay Reselling Side Hustle with AI in One Weekend"
   },
   "https://www.meetup.com/webdesignersdevelopers/events/316576145/": {
     "appearances": 1,
@@ -4019,6 +4178,19 @@
     "snippet": "Round Table\nMonthly · Mon, Nov 2 · 6:30 PM MST\nby Web Design & Development Meetup Group\n4.7\n1 attendee",
     "source": "Meetup",
     "title": "Round Table"
+  },
+  "https://www.meetup.com/weve_got_now/events/317263389/": {
+    "appearances": 1,
+    "community": "General",
+    "date": "Dec 6",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "link": "https://www.meetup.com/weve_got_now/events/317263389/?recId=d8cf8191-9cbb-4826-b7e6-35bb91973e0a&recSource=event-search&searchId=e14d6247-8642-4017-be47-79707c5ef13a&eventOrigin=find_page%24inPerson",
+    "location": "",
+    "query": "black tech conference",
+    "snippet": "Practical AI Workshop to Level Up and Get Paid\nSun, Dec 6 · 2:00 PM EST\nby We've Got Now | AI Tools Explorers Night\n4.8\n8 attendees",
+    "source": "Meetup",
+    "title": "Practical AI Workshop to Level Up and Get Paid"
   },
   "https://www.meetup.com/women-in-big-data-meetup-socal-chapter/events/316804405/": {
     "appearances": 1,
